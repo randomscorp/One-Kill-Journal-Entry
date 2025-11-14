@@ -1,0 +1,3 @@
+﻿# One Kill Journal Entry
+
+A Hollow Knight mod that...

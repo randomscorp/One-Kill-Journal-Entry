@@ -1,0 +1,32 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33829.357
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "One Kill Journal Entry", "One Kill Journal Entry.csproj", "{0F314873-56EE-4C56-BC27-D5EAB3F324EA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Files", "Solution Files", "{AB176C64-BB73-43A9-A87C-7581BA3CA083}"
+	ProjectSection(SolutionItems) = preProject
+		.github\workflows\build.yml = .github\workflows\build.yml
+		.github\dependabot.yml = .github\dependabot.yml
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0F314873-56EE-4C56-BC27-D5EAB3F324EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0F314873-56EE-4C56-BC27-D5EAB3F324EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0F314873-56EE-4C56-BC27-D5EAB3F324EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0F314873-56EE-4C56-BC27-D5EAB3F324EA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F3D3362E-020A-4CFD-A91F-49EEC24CD63B}
+	EndGlobalSection
+EndGlobal
